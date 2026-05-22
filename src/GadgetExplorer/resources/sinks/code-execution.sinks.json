@@ -803,6 +803,234 @@
             ]
         },
         {
+            "declaringType": "Microsoft.Management.Infrastructure.CimSession",
+            "methodName": "InvokeMethod",
+            "parameters": [
+                {
+                    "typeName": "Microsoft.Management.Infrastructure.CimInstance",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "System.String",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "Microsoft.Management.Infrastructure.CimMethodParametersCollection",
+                    "ignoreSinkIfConstant": false
+                }
+            ]
+        },
+        {
+            "declaringType": "Microsoft.Management.Infrastructure.CimSession",
+            "methodName": "InvokeMethod",
+            "parameters": [
+                {
+                    "typeName": "System.String",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "Microsoft.Management.Infrastructure.CimInstance",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "System.String",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "Microsoft.Management.Infrastructure.CimMethodParametersCollection",
+                    "ignoreSinkIfConstant": false
+                }
+            ]
+        },
+        {
+            "declaringType": "Microsoft.Management.Infrastructure.CimSession",
+            "methodName": "InvokeMethod",
+            "parameters": [
+                {
+                    "typeName": "System.String",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "Microsoft.Management.Infrastructure.CimInstance",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "System.String",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "Microsoft.Management.Infrastructure.CimMethodParametersCollection",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "Microsoft.Management.Infrastructure.Options.CimOperationOptions",
+                    "ignoreSinkIfConstant": false
+                }
+            ]
+        },
+        {
+            "declaringType": "Microsoft.Management.Infrastructure.CimSession",
+            "methodName": "InvokeMethod",
+            "parameters": [
+                {
+                    "typeName": "System.String",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "System.String",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "System.String",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "Microsoft.Management.Infrastructure.CimMethodParametersCollection",
+                    "ignoreSinkIfConstant": false
+                }
+            ]
+        },
+        {
+            "declaringType": "Microsoft.Management.Infrastructure.CimSession",
+            "methodName": "InvokeMethod",
+            "parameters": [
+                {
+                    "typeName": "System.String",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "System.String",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "System.String",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "Microsoft.Management.Infrastructure.CimMethodParametersCollection",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "Microsoft.Management.Infrastructure.Options.CimOperationOptions",
+                    "ignoreSinkIfConstant": false
+                }
+            ]
+        },
+        {
+            "declaringType": "Microsoft.Management.Infrastructure.CimSession",
+            "methodName": "InvokeMethodAsync",
+            "parameters": [
+                {
+                    "typeName": "Microsoft.Management.Infrastructure.CimInstance",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "System.String",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "Microsoft.Management.Infrastructure.CimMethodParametersCollection",
+                    "ignoreSinkIfConstant": false
+                }
+            ]
+        },
+        {
+            "declaringType": "Microsoft.Management.Infrastructure.CimSession",
+            "methodName": "InvokeMethodAsync",
+            "parameters": [
+                {
+                    "typeName": "System.String",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "Microsoft.Management.Infrastructure.CimInstance",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "System.String",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "Microsoft.Management.Infrastructure.CimMethodParametersCollection",
+                    "ignoreSinkIfConstant": false
+                }
+            ]
+        },
+        {
+            "declaringType": "Microsoft.Management.Infrastructure.CimSession",
+            "methodName": "InvokeMethodAsync",
+            "parameters": [
+                {
+                    "typeName": "System.String",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "Microsoft.Management.Infrastructure.CimInstance",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "System.String",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "Microsoft.Management.Infrastructure.CimMethodParametersCollection",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "Microsoft.Management.Infrastructure.Options.CimOperationOptions",
+                    "ignoreSinkIfConstant": false
+                }
+            ]
+        },
+        {
+            "declaringType": "Microsoft.Management.Infrastructure.CimSession",
+            "methodName": "InvokeMethodAsync",
+            "parameters": [
+                {
+                    "typeName": "System.String",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "System.String",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "System.String",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "Microsoft.Management.Infrastructure.CimMethodParametersCollection",
+                    "ignoreSinkIfConstant": false
+                }
+            ]
+        },
+        {
+            "declaringType": "Microsoft.Management.Infrastructure.CimSession",
+            "methodName": "InvokeMethodAsync",
+            "parameters": [
+                {
+                    "typeName": "System.String",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "System.String",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "System.String",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "Microsoft.Management.Infrastructure.CimMethodParametersCollection",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "Microsoft.Management.Infrastructure.Options.CimOperationOptions",
+                    "ignoreSinkIfConstant": false
+                }
+            ]
+        },
+        {
             "declaringType": "System.Management.ManagementObject",
             "methodName": "InvokeMethod",
             "parameters": [

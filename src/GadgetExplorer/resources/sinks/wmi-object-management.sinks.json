@@ -1,0 +1,426 @@
+{
+    "sinks": [
+        {
+            "declaringType": "Microsoft.Management.Infrastructure.CimSession",
+            "methodName": "CreateInstance",
+            "parameters": [
+                {
+                    "typeName": "System.String",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "Microsoft.Management.Infrastructure.CimInstance",
+                    "ignoreSinkIfConstant": false
+                }
+            ]
+        },
+        {
+            "declaringType": "Microsoft.Management.Infrastructure.CimSession",
+            "methodName": "CreateInstance",
+            "parameters": [
+                {
+                    "typeName": "System.String",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "Microsoft.Management.Infrastructure.CimInstance",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "Microsoft.Management.Infrastructure.Options.CimOperationOptions",
+                    "ignoreSinkIfConstant": false
+                }
+            ]
+        },
+        {
+            "declaringType": "Microsoft.Management.Infrastructure.CimSession",
+            "methodName": "CreateInstanceAsync",
+            "parameters": [
+                {
+                    "typeName": "System.String",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "Microsoft.Management.Infrastructure.CimInstance",
+                    "ignoreSinkIfConstant": false
+                }
+            ]
+        },
+        {
+            "declaringType": "Microsoft.Management.Infrastructure.CimSession",
+            "methodName": "CreateInstanceAsync",
+            "parameters": [
+                {
+                    "typeName": "System.String",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "Microsoft.Management.Infrastructure.CimInstance",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "Microsoft.Management.Infrastructure.Options.CimOperationOptions",
+                    "ignoreSinkIfConstant": false
+                }
+            ]
+        },
+        {
+            "declaringType": "Microsoft.Management.Infrastructure.CimSession",
+            "methodName": "DeleteInstance",
+            "parameters": [
+                {
+                    "typeName": "Microsoft.Management.Infrastructure.CimInstance",
+                    "ignoreSinkIfConstant": false
+                }
+            ]
+        },
+        {
+            "declaringType": "Microsoft.Management.Infrastructure.CimSession",
+            "methodName": "DeleteInstance",
+            "parameters": [
+                {
+                    "typeName": "System.String",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "Microsoft.Management.Infrastructure.CimInstance",
+                    "ignoreSinkIfConstant": false
+                }
+            ]
+        },
+        {
+            "declaringType": "Microsoft.Management.Infrastructure.CimSession",
+            "methodName": "DeleteInstance",
+            "parameters": [
+                {
+                    "typeName": "System.String",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "Microsoft.Management.Infrastructure.CimInstance",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "Microsoft.Management.Infrastructure.Options.CimOperationOptions",
+                    "ignoreSinkIfConstant": false
+                }
+            ]
+        },
+        {
+            "declaringType": "Microsoft.Management.Infrastructure.CimSession",
+            "methodName": "DeleteInstanceAsync",
+            "parameters": [
+                {
+                    "typeName": "Microsoft.Management.Infrastructure.CimInstance",
+                    "ignoreSinkIfConstant": false
+                }
+            ]
+        },
+        {
+            "declaringType": "Microsoft.Management.Infrastructure.CimSession",
+            "methodName": "DeleteInstanceAsync",
+            "parameters": [
+                {
+                    "typeName": "System.String",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "Microsoft.Management.Infrastructure.CimInstance",
+                    "ignoreSinkIfConstant": false
+                }
+            ]
+        },
+        {
+            "declaringType": "Microsoft.Management.Infrastructure.CimSession",
+            "methodName": "DeleteInstanceAsync",
+            "parameters": [
+                {
+                    "typeName": "System.String",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "Microsoft.Management.Infrastructure.CimInstance",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "Microsoft.Management.Infrastructure.Options.CimOperationOptions",
+                    "ignoreSinkIfConstant": false
+                }
+            ]
+        },
+        {
+            "declaringType": "Microsoft.Management.Infrastructure.CimSession",
+            "methodName": "ModifyInstance",
+            "parameters": [
+                {
+                    "typeName": "Microsoft.Management.Infrastructure.CimInstance",
+                    "ignoreSinkIfConstant": false
+                }
+            ]
+        },
+        {
+            "declaringType": "Microsoft.Management.Infrastructure.CimSession",
+            "methodName": "ModifyInstance",
+            "parameters": [
+                {
+                    "typeName": "System.String",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "Microsoft.Management.Infrastructure.CimInstance",
+                    "ignoreSinkIfConstant": false
+                }
+            ]
+        },
+        {
+            "declaringType": "Microsoft.Management.Infrastructure.CimSession",
+            "methodName": "ModifyInstance",
+            "parameters": [
+                {
+                    "typeName": "System.String",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "Microsoft.Management.Infrastructure.CimInstance",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "Microsoft.Management.Infrastructure.Options.CimOperationOptions",
+                    "ignoreSinkIfConstant": false
+                }
+            ]
+        },
+        {
+            "declaringType": "Microsoft.Management.Infrastructure.CimSession",
+            "methodName": "ModifyInstanceAsync",
+            "parameters": [
+                {
+                    "typeName": "Microsoft.Management.Infrastructure.CimInstance",
+                    "ignoreSinkIfConstant": false
+                }
+            ]
+        },
+        {
+            "declaringType": "Microsoft.Management.Infrastructure.CimSession",
+            "methodName": "ModifyInstanceAsync",
+            "parameters": [
+                {
+                    "typeName": "System.String",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "Microsoft.Management.Infrastructure.CimInstance",
+                    "ignoreSinkIfConstant": false
+                }
+            ]
+        },
+        {
+            "declaringType": "Microsoft.Management.Infrastructure.CimSession",
+            "methodName": "ModifyInstanceAsync",
+            "parameters": [
+                {
+                    "typeName": "System.String",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "Microsoft.Management.Infrastructure.CimInstance",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "Microsoft.Management.Infrastructure.Options.CimOperationOptions",
+                    "ignoreSinkIfConstant": false
+                }
+            ]
+        },
+        {
+            "declaringType": "System.Management.ManagementObject",
+            "methodName": "CopyTo",
+            "parameters": [
+                {
+                    "typeName": "System.Management.ManagementOperationObserver",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "System.Management.ManagementPath",
+                    "ignoreSinkIfConstant": false
+                }
+            ]
+        },
+        {
+            "declaringType": "System.Management.ManagementObject",
+            "methodName": "CopyTo",
+            "parameters": [
+                {
+                    "typeName": "System.Management.ManagementOperationObserver",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "System.Management.ManagementPath",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "System.Management.PutOptions",
+                    "ignoreSinkIfConstant": false
+                }
+            ]
+        },
+        {
+            "declaringType": "System.Management.ManagementObject",
+            "methodName": "CopyTo",
+            "parameters": [
+                {
+                    "typeName": "System.Management.ManagementOperationObserver",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "System.String",
+                    "ignoreSinkIfConstant": false
+                }
+            ]
+        },
+        {
+            "declaringType": "System.Management.ManagementObject",
+            "methodName": "CopyTo",
+            "parameters": [
+                {
+                    "typeName": "System.Management.ManagementOperationObserver",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "System.String",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "System.Management.PutOptions",
+                    "ignoreSinkIfConstant": false
+                }
+            ]
+        },
+        {
+            "declaringType": "System.Management.ManagementObject",
+            "methodName": "CopyTo",
+            "parameters": [
+                {
+                    "typeName": "System.Management.ManagementPath",
+                    "ignoreSinkIfConstant": false
+                }
+            ]
+        },
+        {
+            "declaringType": "System.Management.ManagementObject",
+            "methodName": "CopyTo",
+            "parameters": [
+                {
+                    "typeName": "System.Management.ManagementPath",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "System.Management.PutOptions",
+                    "ignoreSinkIfConstant": false
+                }
+            ]
+        },
+        {
+            "declaringType": "System.Management.ManagementObject",
+            "methodName": "CopyTo",
+            "parameters": [
+                {
+                    "typeName": "System.String",
+                    "ignoreSinkIfConstant": false
+                }
+            ]
+        },
+        {
+            "declaringType": "System.Management.ManagementObject",
+            "methodName": "CopyTo",
+            "parameters": [
+                {
+                    "typeName": "System.String",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "System.Management.PutOptions",
+                    "ignoreSinkIfConstant": false
+                }
+            ]
+        },
+        {
+            "declaringType": "System.Management.ManagementObject",
+            "methodName": "Delete",
+            "parameters": []
+        },
+        {
+            "declaringType": "System.Management.ManagementObject",
+            "methodName": "Delete",
+            "parameters": [
+                {
+                    "typeName": "System.Management.DeleteOptions",
+                    "ignoreSinkIfConstant": false
+                }
+            ]
+        },
+        {
+            "declaringType": "System.Management.ManagementObject",
+            "methodName": "Delete",
+            "parameters": [
+                {
+                    "typeName": "System.Management.ManagementOperationObserver",
+                    "ignoreSinkIfConstant": false
+                }
+            ]
+        },
+        {
+            "declaringType": "System.Management.ManagementObject",
+            "methodName": "Delete",
+            "parameters": [
+                {
+                    "typeName": "System.Management.ManagementOperationObserver",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "System.Management.DeleteOptions",
+                    "ignoreSinkIfConstant": false
+                }
+            ]
+        },
+        {
+            "declaringType": "System.Management.ManagementObject",
+            "methodName": "Put",
+            "parameters": []
+        },
+        {
+            "declaringType": "System.Management.ManagementObject",
+            "methodName": "Put",
+            "parameters": [
+                {
+                    "typeName": "System.Management.ManagementOperationObserver",
+                    "ignoreSinkIfConstant": false
+                }
+            ]
+        },
+        {
+            "declaringType": "System.Management.ManagementObject",
+            "methodName": "Put",
+            "parameters": [
+                {
+                    "typeName": "System.Management.ManagementOperationObserver",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "System.Management.PutOptions",
+                    "ignoreSinkIfConstant": false
+                }
+            ]
+        },
+        {
+            "declaringType": "System.Management.ManagementObject",
+            "methodName": "Put",
+            "parameters": [
+                {
+                    "typeName": "System.Management.PutOptions",
+                    "ignoreSinkIfConstant": false
+                }
+            ]
+        }
+    ]
+}

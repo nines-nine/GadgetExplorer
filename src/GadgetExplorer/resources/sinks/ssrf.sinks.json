@@ -53,6 +53,78 @@
             "nativeEntryPoint": "URLDownloadToFile*"
         },
         {
+            "declaringType": "Microsoft.Management.Infrastructure.CimSession",
+            "methodName": "Create",
+            "parameters": [
+                {
+                    "typeName": "System.String",
+                    "ignoreSinkIfConstant": false
+                }
+            ]
+        },
+        {
+            "declaringType": "Microsoft.Management.Infrastructure.CimSession",
+            "methodName": "Create",
+            "parameters": [
+                {
+                    "typeName": "System.String",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "Microsoft.Management.Infrastructure.Options.CimSessionOptions",
+                    "ignoreSinkIfConstant": false
+                }
+            ]
+        },
+        {
+            "declaringType": "Microsoft.Management.Infrastructure.CimSession",
+            "methodName": "CreateAsync",
+            "parameters": [
+                {
+                    "typeName": "System.String",
+                    "ignoreSinkIfConstant": false
+                }
+            ]
+        },
+        {
+            "declaringType": "Microsoft.Management.Infrastructure.CimSession",
+            "methodName": "CreateAsync",
+            "parameters": [
+                {
+                    "typeName": "System.String",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "Microsoft.Management.Infrastructure.Options.CimSessionOptions",
+                    "ignoreSinkIfConstant": false
+                }
+            ]
+        },
+        {
+            "declaringType": "Microsoft.Management.Infrastructure.CimSession",
+            "methodName": "TestConnection",
+            "parameters": []
+        },
+        {
+            "declaringType": "Microsoft.Management.Infrastructure.CimSession",
+            "methodName": "TestConnection",
+            "parameters": [
+                {
+                    "typeName": "Microsoft.Management.Infrastructure.CimInstance&",
+                    "ignoreSinkIfConstant": false
+                },
+                {
+                    "typeName": "Microsoft.Management.Infrastructure.CimException&",
+                    "ignoreSinkIfConstant": false
+                }
+            ]
+        },
+        {
+            "declaringType": "System.Management.ManagementScope",
+            "methodName": "Connect",
+            "parameters": []
+        },
+        {
             "declaringType": "System.Net.WebRequest",
             "methodName": "Create",
             "parameters": [
