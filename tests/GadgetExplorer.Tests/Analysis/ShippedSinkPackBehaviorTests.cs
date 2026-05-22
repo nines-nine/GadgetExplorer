@@ -29,7 +29,7 @@ namespace GadgetExplorer.Tests.Analysis
         {
             IReadOnlyList<SinkDefinition> includeSinks = SinkConfigurations.Load(SinkConfigurationKind.Include);
 
-            Assert.Equal(538, includeSinks.Count);
+            Assert.Equal(587, includeSinks.Count);
 
             string[] collapsedFamilies = [.. includeSinks
                 .Select(sink => string.IsNullOrWhiteSpace(sink.NativeEntryPoint)
@@ -37,7 +37,7 @@ namespace GadgetExplorer.Tests.Analysis
                     : $"{sink.NativeModule}!{sink.NativeEntryPoint}")
                 .Distinct(StringComparer.Ordinal)];
 
-            Assert.Equal(274, collapsedFamilies.Length);
+            Assert.Equal(289, collapsedFamilies.Length);
         }
 
         [Fact]
@@ -79,6 +79,74 @@ namespace GadgetExplorer.Tests.Analysis
                 string.Equals(sink.DeclaringType, "System.Management.Automation.PowerShell", StringComparison.Ordinal) &&
                 string.Equals(sink.MethodName, "Invoke", StringComparison.Ordinal) &&
                 sink.ParameterTypeNames.SequenceEqual(["System.Collections.IEnumerable", "System.Collections.Generic.IList`1<T>"]));
+
+            IReadOnlyList<SinkDefinition> codeExecutionSinks = LoadShippedSinkFile("code-execution.sinks.json");
+            IReadOnlyList<SinkDefinition> ssrfSinks = LoadShippedSinkFile("ssrf.sinks.json");
+            IReadOnlyList<SinkDefinition> wmiObjectManagementSinks = LoadShippedSinkFile("wmi-object-management.sinks.json");
+
+            AssertContainsSink(
+                codeExecutionSinks,
+                "Microsoft.Management.Infrastructure.CimSession",
+                "InvokeMethod",
+                "System.String",
+                "System.String",
+                "System.String",
+                "Microsoft.Management.Infrastructure.CimMethodParametersCollection");
+
+            AssertContainsSink(
+                ssrfSinks,
+                "System.Management.ManagementScope",
+                "Connect");
+
+            AssertContainsSink(
+                ssrfSinks,
+                "Microsoft.Management.Infrastructure.CimSession",
+                "TestConnection",
+                "Microsoft.Management.Infrastructure.CimInstance&",
+                "Microsoft.Management.Infrastructure.CimException&");
+
+            AssertContainsSink(
+                wmiObjectManagementSinks,
+                "System.Management.ManagementObject",
+                "Put");
+
+            AssertContainsSink(
+                wmiObjectManagementSinks,
+                "System.Management.ManagementObject",
+                "Delete",
+                "System.Management.DeleteOptions");
+
+            AssertContainsSink(
+                wmiObjectManagementSinks,
+                "System.Management.ManagementObject",
+                "CopyTo",
+                "System.String",
+                "System.Management.PutOptions");
+
+            AssertContainsSink(
+                wmiObjectManagementSinks,
+                "Microsoft.Management.Infrastructure.CimSession",
+                "ModifyInstance",
+                "System.String",
+                "Microsoft.Management.Infrastructure.CimInstance",
+                "Microsoft.Management.Infrastructure.Options.CimOperationOptions");
         }
+
+        private static IReadOnlyList<SinkDefinition> LoadShippedSinkFile(string fileName)
+        {
+            string includePath = SinkConfigurations.ResolvePath(SinkConfigurationKind.Include);
+            return SinkConfigurations.Load(SinkConfigurationKind.Include, Path.Combine(includePath, fileName));
+        }
+
+        private static void AssertContainsSink(
+            IReadOnlyList<SinkDefinition> sinks,
+            string declaringType,
+            string methodName,
+            params string[] parameterTypeNames)
+            => Assert.Contains(sinks, sink =>
+                string.Equals(sink.DeclaringType, declaringType, StringComparison.Ordinal) &&
+                string.Equals(sink.MethodName, methodName, StringComparison.Ordinal) &&
+                sink.HasExplicitParameterSignature &&
+                sink.ParameterTypeNames.SequenceEqual(parameterTypeNames));
     }
 }
